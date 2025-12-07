@@ -1,0 +1,9 @@
+.container{
+    background-color: red;
+    height: 200px;
+}
+
+.container-fluid{
+    background-color:green;
+    height: 200px;
+}
